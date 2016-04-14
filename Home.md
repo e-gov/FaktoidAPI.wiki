@@ -1,0 +1,1 @@
+Esialgne süsteemi pilt on näha siin: https://www.dropbox.com/s/wousv6ih9we1y3m/2016-04-14%2014.37.43.jpg
